@@ -1,0 +1,47 @@
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+env/
+
+# Models (ไฟล์ใหญ่)
+*.pth
+*.pt
+*.weights
+*.onnx
+
+# Images & Videos (ไฟล์ใหญ่)
+*.jpg
+*.png
+*.jpeg
+*.mp4
+*.avi
+
+# Datasets
+datasets/
+data/
+images/
+train/
+val/
+test/
+
+# Logs
+*.log
+runs/
+wandb/
+
+#axmodel
+axmodel_build/
+datasets/
+configs/
+models/
+outputs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
